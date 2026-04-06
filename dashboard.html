@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Mathura Holidays" content="Responsive Signup and Signin Page with JavaScript Validations">
+    <title>Mathura Holidays | My Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #00A8A8, #007BFF);
+        min-height: 100vh;
+        padding-top: 70px;
+    }
+
+    .container {
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(10px);
+        border-radius: 18px;
+        padding: 30px;
+    }
+
+    .navbar {
+        background: #ffffff;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        padding: 12px 0;
+    }
+
+    .navbar-brand {
+        color: #00A8A8;
+        font-weight: bold;
+    }
+
+    .btn-light {
+        background: #FF6B35;
+        border: none;
+        color: white;
+        border-radius: 25px;
+        padding: 6px 16px;
+    }
+
+    .btn-light:hover {
+        background: #e85a2a;
+    }
+
+    .card {
+        border: none;
+        border-radius: 14px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-6px);
+    }
+
+    .stats-card {
+        background: #007BFF;
+        text-align: center;
+        color: white;
+    }
+
+    .profile-card {
+        background: #007BFF;
+        color: white;
+        border-radius: 14px;
+    }
+
+    .table thead th {
+        background: #007BFF;
+        color: white;
+        border: none;
+    }
+
+    .btn-primary {
+        background: #00A8A8;
+        border: none;
+        border-radius: 8px;
+    }
+
+    .btn-primary:hover {
+        background: #00A8A8;
+    }
+
+    .btn-accent {
+        background: #FF6B35;
+        border: none;
+        color: white;
+        border-radius: 25px;
+        padding: 8px 18px;
+    }
+
+    .btn-accent:hover {
+        background: #e85a2a;
+    }
+
+    h3 span {
+        color: #00A8A8;
+    }
+
+    @media (max-width: 768px) {
+        h3 {
+            text-align: center;
+        }
+    }
+</style>
+</head>
+
+<body>
+    <nav class="navbar navbar-dark px-3">
+        <span class="navbar-brand">🌍 Mathura Holidays - My Dashboard</span>
+        <button class="btn btn-accent btn-sm" onclick="logout()">Logout</button>
+    </nav>
+    <div class="container mt-4 p-4 bg-white rounded-4 shadow-lg">
+        <h3 class="mb-4">Welcome back, <span id="displayName"></span> 👋</h3>
+        <div class="row text-center mb-4 g-3">
+            <div class="col-md-3">
+                <div class="card stats-card p-3">
+                    <h6>✈️ Total Trips</h6>
+                    <h3>6</h3>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card stats-card p-3">
+                    <h6>❤️ Wishlist</h6>
+                    <h3>12</h3>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card stats-card p-3">
+                    <h6>📦 Bookings</h6>
+                    <h3>3</h3>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card stats-card p-3">
+                    <h6>⭐ Reviews</h6>
+                    <h3>8</h3>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card profile-card p-3 h-100">
+                    <h5 class="text-center mb-4">👤Profile</h5>
+                    <p><b>Name:</b> <span id="profileName"></span></p>
+                    <p><b>Email:</b> <span id="profileEmail"></span></p>
+                    <p><b>Phone:</b> <span id="profilePhone"></span></p>
+                    <p><b>Location:</b> <span id="profileLocation"></span></p>
+
+                </div>
+            </div>
+            <div class="col-md-8">
+                <div class="card p-3 h-100">
+                    <h5>📄 Recent Bookings</h5>
+                    <table class="table mt-3 align-middle">
+                        <thead>
+                            <tr>
+                                <th>Destination</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Goa</td>
+                                <td>April 2026</td>
+                                <td><span class="badge bg-success">Confirmed</span></td>
+                            </tr>
+                            <tr>
+                                <td>Jaipur</td>
+                                <td>May 2026</td>
+                                <td><span class="badge bg-warning text-dark">Pending</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

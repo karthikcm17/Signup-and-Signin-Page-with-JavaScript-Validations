@@ -1,0 +1,114 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #F7FAFC;
+    color: black;
+}
+
+.navbar {
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+}
+
+.navbar-brand {
+    color: #00A8A8;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+.navbar-brand:hover {
+    color: #333;
+}
+
+.navbar-toggler {
+    border-color: rgba(0,0,0,0.2);
+}
+
+.nav-link {
+    color: #333;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #00A8A8;
+}
+
+body {
+    padding-top: 70px;
+}
+
+.home-cont {
+    background: linear-gradient(135deg, #00A8A8, #007BFF);
+    color: white;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+}
+
+.login-card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary {
+    background: #00A8A8;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #008080;
+}
+
+.btn-accent {
+    background: linear-gradient(135deg, #FF6B35, #ff8c42);
+    border: none;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn-accent:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255,107,53,0.4);
+}
+
+.card {
+    border: none;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.card-body h5 {
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+section {
+    padding: 70px 0;
+}
+
+footer {
+    background: #0f172a;
+    color: #ccc;
+}
+
+footer h5 {
+    color: white;
+}
+
+.form-control {
+    border-radius: 8px;
+}
